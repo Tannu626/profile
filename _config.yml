@@ -88,17 +88,30 @@ content:
     layout: text
     content: |
       **Certifications**
+
       - ISTQB Certified - CTFL (Foundation Level)
 
       **Core Competencies**
-      - Manual Testing | Automation Testing | Mobile Testing | Performance Testing | Functional Testing | Integration Testing | API Testing | Defect Triage | UI/UX & UAT
+
+      - Manual Testing
+      - Automation Testing
+      - Mobile Testing
+      - Performance Testing
+      - Functional Testing
+      - Integration Testing
+      - API Testing
+      - Defect Triage
+      - UI/UX & UAT
 
       **Programming & Tools**
+
       - **Proficient:** JMeter, Playwright, Selenium, TestNG, Java, Git, Postman, JIRA, Rest APIs, SQL, Agile/Scrum/Kanban, PostgreSQL.
       - **Familiar:** Maven, Jenkins, Azure, CI/CD, Grafana, Docker, JavaScript, Typescript, DevOps, Browserstack.
 
       **Languages**
-      - English - Fluent | Dutch - Learning
+
+      - English - Fluent
+      - Dutch - Learning
 
 # Footer
 footer_show_references: true

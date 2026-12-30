@@ -1,0 +1,34 @@
+PINEAPPLE,
+I have 5 years of industry experience working in SaaS based startup, where I was responsible for 4 modules. I have experience in functional/integration/regression etc. (Manual testing) which is relevant for your project/web-application. 
+
+Apart from that I also have experience in automation testing, api testing with postman, chrome dev tools(network tabs), splunk and grafana for logs checking. Loom for video recording.
+
+You specifically mentioned that no testplan/introduction document is given, which is also aligned with how I would test you application to start with fresh context.
+
+I am attaching my sample bug report which I did for a client in past: https://docs.google.com/spreadsheets/d/1TXv6Zr5sNJAJPPiCCpTTcsortpt__BfNqD1liS9DtkQ/edit?gid=549049062#gid=549049062
+
+Above sample report doesn't follow your requirement as it was done for my previous client but rest assured i will covered all the ask that you have.  
+
+
+Timezone: 
+----------
+CET (Central European Time)
+
+Earliest Startdate: 
+--------------------
+As Soon As Possible
+
+Tools Used for Engagement:
+---------------------------
+I am comfortable in any communication channel be it microsoft teams, zoom chat, slack or any other. I mostly used google sheet for bug tracking, but also have experience in tools like JIRA, Notion, Atlassian. 
+
+One Bug found that team has missed: 
+------------------------------------
+It was an functional bug. In my tenure(while working for full time position), I was reposible for iAsset, which is SaaS webapplication used to track assets of telecom sites. There was an intake form which was used to register an asset. Asset had multiple source (company owned, rental from companyB). 
+Product was in production. 
+Sometimes our company used to buy rental asset, but there was no way to get that captured in our system, and this caused asset to registered twice, (once as rental first, and afterwards company owned as company bought it). I was testing reporting section to generate asset movement for a region. During data integrity check I found the duplication issue. This was missed from teams as they were working in silos on only specific part of the application. I reported it back to teh team. 
+
+
+
+I am pro-active freelancer, so I will reach out to you as soon as i have questions, and available on mobile devices, so please contact me if you like my proposal.
+I have experience in freelancing but starting new in upwork platform, so i am keeping my budget minimal to get my first client :) 
